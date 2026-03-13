@@ -1,0 +1,100 @@
+{
+    "Hexes": [
+        {
+            "Terrain": 0,
+            "Number": 5
+        },
+        {
+            "Terrain": 0,
+            "Number": 2
+        },
+        {
+            "Terrain": 1,
+            "Number": 6
+        },
+        {
+            "Terrain": 1,
+            "Number": 8
+        },
+        {
+            "Terrain": 2,
+            "Number": 3
+        },
+        {
+            "Terrain": 2,
+            "Number": 10
+        },
+        {
+            "Terrain": 3,
+            "Number": 9
+        },
+        {
+            "Terrain": 3,
+            "Number": 4
+        },
+        {
+            "Terrain": 4,
+            "Number": 11
+        },
+        {
+            "Terrain": 5,
+            "Number": 7
+        }
+    ],
+    "SettlementPositions": [
+        {
+            "AdjacentHexes": [
+                0,
+                1
+            ]
+        },
+        {
+            "AdjacentHexes": [
+                0,
+                2
+            ]
+        },
+        {
+            "AdjacentHexes": [
+                1,
+                3
+            ]
+        },
+        {
+            "AdjacentHexes": [
+                2,
+                4
+            ]
+        },
+        {
+            "AdjacentHexes": [
+                3,
+                5
+            ]
+        },
+        {
+            "AdjacentHexes": [
+                4,
+                6
+            ]
+        },
+        {
+            "AdjacentHexes": [
+                5,
+                7
+            ]
+        },
+        {
+            "AdjacentHexes": [
+                6,
+                8
+            ]
+        },
+        {
+            "AdjacentHexes": [
+                7,
+                9
+            ]
+        }
+    ]
+}
